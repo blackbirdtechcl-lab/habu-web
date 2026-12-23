@@ -27,8 +27,8 @@
     var raton = { x: -9999, y: -9999 }, soltar = 0;
     var recibidasEl = uno("[data-recibidas]"), sumaEl = uno("[data-suma]"), ultRec = -1, ultSuma = -1;
     var riel = todos("[data-ir]", maquina);
-    var logo = window.Path2D ? new Path2D("M32 6 40 34 58 48 40 46 36 58H28L24 46 6 48 24 34Z") : null;
-    var logoIn = window.Path2D ? new Path2D("M32 6 35.5 34H28.5Z") : null;
+    var logo = window.Path2D ? new Path2D("M8 10Q16 3 24 10V26H40V10Q48 3 56 10V47L52 57H44L40 47V38H24V47L20 57H12L8 47Z") : null;
+    var logoIn = window.Path2D ? new Path2D("M11 12Q16 8 21 12L16 21ZM43 12Q48 8 53 12L48 21Z") : null;
     var M = { x: 0, y: 0, r: 0, w: 0, h: 0, blanco: 0, sello: 0, k: 60, lag: 0 };
 
     var crear = function () {
